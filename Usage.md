@@ -1,5 +1,3 @@
-## Usage
-
 ### 1. Get local time of some address
 ```
 WhichTime.in( somewhere, google_api_key, your_time )
