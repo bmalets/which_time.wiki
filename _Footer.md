@@ -1,1 +1,1 @@
-### [* fork it](https://github.com/bmalets/which_time/fork)
+##### [=> fork it <=](https://github.com/bmalets/which_time/fork)
