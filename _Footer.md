@@ -1,1 +1,1 @@
-##### [=> fork it <=](https://github.com/bmalets/which_time/fork)
+##### [Fork It](https://github.com/bmalets/which_time/fork)   |   [Home](https://github.com/bmalets/which_time/wiki)   |   [Installation](https://github.com/bmalets/which_time/wiki/Installation)   |   [Usage](https://github.com/bmalets/which_time/wiki/Usage)   |   [Contributing](https://github.com/bmalets/which_time/wiki/Contributing)
