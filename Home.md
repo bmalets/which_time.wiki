@@ -5,26 +5,26 @@
 ### Just do this simple things:
 
 ```
-  WhichTime.in("Kyiv", "AIzaSyCqfXRRJ1d8mCS_I0Kcs4XnaZ9KYRUrJVE")
+  WhichTime.in "Kyiv", api_key: "AIzaSyCqfXRRJ1d8mCS_I0Kcs4XnaZ9KYRUrJVE"
   # => 2015-07-06 03:53:10 +0300
-  WhichTime.in("Lviv", "AIzaSyCqfXRRJ1d8mCS_I0Kcs4XnaZ9KYRUrJVE")
+  WhichTime.in "Lviv", api_key: "AIzaSyCqfXRRJ1d8mCS_I0Kcs4XnaZ9KYRUrJVE"
   # => 2015-07-04 03:53:10 +0300
-  WhichTime.in("Walldorf", "AIzaSyCqfXRRJ1d8mCS_I0Kcs4XnaZ9KYRUrJVE")
+  WhichTime.in "Walldorf", api_key: "AIzaSyCqfXRRJ1d8mCS_I0Kcs4XnaZ9KYRUrJVE"
   # => 2015-07-04 02:53:10 +0300
 ```
 
 #### OR
 
 ```
-  somewhere = WhichTime.new("Kyiv", "AIzaSyCqfXRRJ1d8mCS_I0Kcs4XnaZ9KYRUrJVE")
+  somewhere = WhichTime.new "Kyiv", api_key: "AIzaSyCqfXRRJ1d8mCS_I0Kcs4XnaZ9KYRUrJVE"
   somewhere.time
   # => 2015-07-06 03:53:10 +0300
 
-  somewhere = WhichTime.new("Lviv", "AIzaSyCqfXRRJ1d8mCS_I0Kcs4XnaZ9KYRUrJVE")
+  somewhere = WhichTime.new "Lviv", api_key: "AIzaSyCqfXRRJ1d8mCS_I0Kcs4XnaZ9KYRUrJVE"
   somewhere.time
   # => 2015-07-04 03:53:10 +0300
 
-  somewhere = WhichTime.new("Walldorf", "AIzaSyCqfXRRJ1d8mCS_I0Kcs4XnaZ9KYRUrJVE")
+  somewhere = WhichTime.new "Walldorf", api_key: "AIzaSyCqfXRRJ1d8mCS_I0Kcs4XnaZ9KYRUrJVE"
   somewhere.time
   # => 2015-07-04 02:53:10 +0300
 ```
