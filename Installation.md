@@ -1,4 +1,3 @@
-## Installation
 
 1. Create google app for your project to use Google API.
 2. Enable ```Geocoding API``` and ```TimeZone API``` access for your google app.
