@@ -6,13 +6,14 @@
    (something like ```"AIzaSyCqfXRRJ1d8mCS_I0Kcs4XnaZ9KYRUrJVE"```). 
 4. Set up your google app for work (in development mode usage of API is limited: only 2500 requests per day)
 5. Add this line to your application's Gemfile:
-
-    gem 'which_time'
-
+```
+gem 'which_time'
+```
 And then execute:
-
-    $ bundle
-
+```
+$ bundle
+```
 Manually:
-
-    gem install which_time
+```
+gem install which_time
+```
